@@ -21,7 +21,7 @@ Judgements
 Stretch goal
 - With enough responses, it would be valuable to show a participant how their judgement compared to their peers (based on demographic information like age, academic rank, or field of study) 
 - We could offer this as a visualization of the distribution of judgements 
-- Upon completing a scenario judgement, we display how their choice  
+- Upon completing a scenario judgement, we display how their choice ranks or do it at the end  
 
 **Reliable way to get data out of platform for analysis**
 - Export tables

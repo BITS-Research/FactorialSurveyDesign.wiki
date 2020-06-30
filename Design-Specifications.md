@@ -1,10 +1,10 @@
 There are really three components needed: 
 
-1. Platform for conducting FVS
+**Platform for conducting FVS**
 - Qualtrics (proprietary and closed source)
 - Design our own platform or web app (open source - so that others could use our survey template)
 
-2. Design of / Use of the platform for our study. 
+**Design of / Use of the platform for our study. **
 
 Design
 - Each participant will enter demographic information 
@@ -23,5 +23,5 @@ Stretch goal
 - We could offer this as a visualization of the distribution of judgements 
 - Upon completing a scenario judgement, we display how their choice  
 
-3. Reliable way to get data out of platform for analysis 
-- Export tables 
+**Reliable way to get data out of platform for analysis **
+- Export tables

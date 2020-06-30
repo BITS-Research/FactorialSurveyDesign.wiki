@@ -4,7 +4,7 @@ There are really three components needed:
 - Qualtrics (proprietary and closed source)
 - Design our own platform or web app (open source - so that others could use our survey template)
 
-**Design of / Use of the platform for our study. **
+**Configure Platform for our study**
 
 Design
 - Each participant will enter demographic information 
@@ -23,5 +23,5 @@ Stretch goal
 - We could offer this as a visualization of the distribution of judgements 
 - Upon completing a scenario judgement, we display how their choice  
 
-**Reliable way to get data out of platform for analysis **
+**Reliable way to get data out of platform for analysis**
 - Export tables
